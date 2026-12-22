@@ -1,19 +1,18 @@
-SITE PESSOAL — MAYSA CAROLINE
+MEDIA KIT — MAYSA CAROLINE
 
-Arquivos:
+Arquivos do site:
 - index.html
 - style.css
 - script.js
-- assets/ (para capas e imagens reais)
+- assets/maysa-beauty.jpeg
+- assets/maysa-bride.webp
 
-PUBLICAÇÃO:
-1. Crie um repositório separado no GitHub para este site.
-2. Envie os arquivos desta pasta para a raiz do repositório.
-3. Em Settings > Pages, escolha Deploy from a branch, branch main e pasta /(root).
-4. Salve e aguarde o endereço do GitHub Pages.
+ATUALIZAÇÃO:
+- Abertura com as duas fotos reais da Maysa, sem logo ou iPhone.
+- Portfólio profissional com link corrigido.
+- Instagram e TikTok com links clicáveis e dados separados.
+- Reels carregados em embeds oficiais do Instagram dentro da página.
+- Contato por Instagram e WhatsApp (wa.me).
 
-IMPORTANTE:
-- Os links do Instagram @midiakeemi e do portfólio MÍDIAKEEMI já estão configurados.
-- Os cards da galeria já abrem os Reels originais do Instagram.
-- As capas são provisórias em estilo gráfico. Para usar miniaturas reais, adicione imagens em assets/ e personalize os cards no script.js.
-- Os números do media kit são os informados nos Insights enviados pela Maysa.
+Para publicar, substitua os arquivos antigos do repositório por estes arquivos e mantenha a pasta assets.
+Observação: a reprodução dos Reels incorporados depende de o Instagram permitir a incorporação pública da publicação e do carregamento do serviço de embeds.

@@ -21,3 +21,38 @@
 .portrait-sticker{position:absolute;z-index:2;color:#e0c7ff;text-shadow:0 4px 20px #000}
 .sticker-one{top:13%;right:12%;font-size:2.5rem}.sticker-two{bottom:13%;left:5%;font:700 1rem 'Space Grotesk';background:#291a38;border:1px solid #bd8cff66;border-radius:30px;padding:10px 14px}
 @media(max-width:650px){.hero{display:grid;grid-template-columns:1fr;gap:12px}.hero-portrait{min-height:400px;margin-top:10px}.portrait-frame{width:min(275px,76%)}.portrait-frame img{height:315px}.portrait-orbit{width:310px}.hero h1{font-size:3.5rem}}
+
+/* Abertura com as duas fotos reais, em composição editorial */
+.photo-collage{min-height:500px;display:block;position:relative;isolation:isolate}
+.collage-glow{position:absolute;width:360px;height:360px;left:50%;top:50%;transform:translate(-50%,-50%);border-radius:50%;background:#854bc055;filter:blur(65px);z-index:-1}
+.collage-photo{position:absolute;margin:0;padding:10px 10px 35px;background:#f1e8f7;border:1px solid #ffffff88;box-shadow:0 25px 70px #05020c99;border-radius:5px}
+.collage-photo img{display:block;width:100%;height:100%;object-fit:cover;border-radius:2px}
+.collage-main{width:min(285px,70%);height:390px;left:12%;top:7%;transform:rotate(-5deg);z-index:2}
+.collage-main img{object-position:center 32%}
+.collage-main figcaption{position:absolute;bottom:10px;left:12px;color:#24172f;font:700 .75rem 'Space Grotesk';letter-spacing:.12em}
+.collage-second{width:min(235px,58%);height:315px;right:2%;bottom:4%;transform:rotate(7deg);z-index:1}
+.collage-second img{object-position:center 30%}
+.collage-star{position:absolute;right:9%;top:8%;font-size:2.6rem;color:#d8baff;text-shadow:0 0 24px #b98ce8}
+.platform-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:28px}
+.platform-card{padding:27px;border:1px solid #ffffff20;border-radius:16px;background:linear-gradient(145deg,#241832,#171020)}
+.tiktok-platform-card{background:linear-gradient(145deg,#30203f,#171020)}
+.platform-heading{display:flex;justify-content:space-between;gap:12px;align-items:center;color:#cda8f6;font-size:.68rem;font-weight:700;letter-spacing:.13em}
+.platform-heading a{font-size:.65rem;letter-spacing:0;color:#eee0ff;text-decoration:underline;text-underline-offset:4px}
+.platform-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:22px 14px;margin:28px 0}
+.platform-stats strong{display:block;color:#e0c8ff;font:600 clamp(1.6rem,3vw,2.4rem) 'Space Grotesk'}
+.platform-stats span{display:block;margin-top:4px;color:#a99bb7;font-size:.72rem}
+.platform-card p{margin:0;color:#c9bfd5;font-size:.82rem;line-height:1.75}
+.insights-block{margin-top:34px;padding-top:26px;border-top:1px solid #ffffff1a}
+.insights-block .eyebrow{margin-bottom:5px}
+.insight-row{grid-template-columns:repeat(5,1fr)}
+.contact-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:24px auto 20px}
+.contact-actions .button{margin:0}
+.whatsapp-button{background:#1d4938;color:#eafff4;border:1px solid #55a982}
+.contact-socials{display:flex;justify-content:center;gap:24px;flex-wrap:wrap;color:#c9a4f1;font-size:.78rem}
+.reel-card{justify-content:flex-start;gap:13px;min-height:180px}
+.reel-play{align-self:flex-start;position:relative;z-index:1;background:#a56be2;color:white;border:0;border-radius:24px;padding:10px 14px;font:700 .72rem 'DM Sans';cursor:pointer}
+.reel-embed{position:relative;z-index:2;width:100%;margin-top:5px}
+.reel-embed[hidden]{display:none}
+.reel-card:has(.reel-embed:not([hidden])){grid-column:span 2;aspect-ratio:auto;min-height:0}
+@media(max-width:900px){.platform-grid{grid-template-columns:1fr}.insight-row{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:650px){.photo-collage{min-height:420px;margin-top:12px}.collage-main{width:68%;height:340px;left:4%;top:3%}.collage-second{width:55%;height:260px;right:1%;bottom:0}.collage-star{right:5%;top:3%}.platform-grid{grid-template-columns:1fr}.platform-card{padding:22px}.platform-heading{align-items:flex-start;flex-direction:column}.insight-row{grid-template-columns:repeat(2,1fr)}.contact-actions{flex-direction:column;align-items:stretch}.contact-actions .button{justify-content:center}.reel-card:has(.reel-embed:not([hidden])){grid-column:span 2}.reel-embed blockquote{max-width:100%!important}}
