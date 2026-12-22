@@ -4,32 +4,7 @@
 
 .brand-instagram{display:block;margin-top:13px;color:#76538f;font-size:.75rem;font-weight:700}.brand-instagram:hover{color:#4b2868}
 
-/* Composição do Media Kit: fotos originais, sem filtros ou retoques */
-.media-collage{position:relative;isolation:isolate;min-height:610px;margin:46px auto 12px;max-width:900px;padding:54px 7%;display:flex;align-items:center;justify-content:center;gap:0;background:radial-gradient(ellipse at 72% 22%,#553276 0,transparent 42%),linear-gradient(135deg,#21132f,#120c1b 72%);border:1px solid #ffffff18;border-radius:24px;overflow:hidden}
-.media-collage:before,.media-collage:after{content:"";position:absolute;z-index:-1;border:1px solid #b98ce855;border-radius:50%;width:75%;height:55%;transform:rotate(-24deg)}
-.media-collage:after{width:65%;height:70%;transform:rotate(34deg);border-color:#ffffff18}
-.media-collage-title{position:absolute;top:27px;right:8%;z-index:4;color:#eadbfa;font:600 clamp(1.5rem,3vw,2.4rem) "Space Grotesk";letter-spacing:.03em;transform:rotate(3deg)}
-.media-collage-title span{color:#c69cff}
-.media-phone{position:relative;width:43%;max-width:310px;padding:13px 10px 16px;background:linear-gradient(145deg,#b88be9,#332044 25%,#09070d 60%,#74489c);border:2px solid #c9a6ed;border-radius:38px;box-shadow:0 22px 55px #05020caa,0 0 0 5px #4e2e6b;transform:rotate(-7deg);z-index:2}
-.media-phone:before{content:"";position:absolute;inset:5px;border:1px solid #ffffff30;border-radius:32px;pointer-events:none;z-index:2}
-.media-phone img{display:block;width:100%;height:410px;object-fit:cover;object-position:center 36%;border-radius:27px}
-.phone-speaker{position:absolute;top:16px;left:50%;transform:translateX(-50%);width:74px;height:13px;background:#09070d;border-radius:0 0 12px 12px;z-index:3}
-.phone-spark{position:absolute;right:22px;top:30px;color:#d9baff;font-size:1.6rem;text-shadow:0 0 15px #c69cff}
-.media-polaroid{position:relative;z-index:3;width:43%;max-width:330px;margin:92px 0 0 -26px;padding:13px 13px 0;background:#f5eff8;box-shadow:0 22px 55px #05020c99;transform:rotate(6deg)}
-.media-polaroid img{display:block;width:100%;height:355px;object-fit:cover;object-position:center 30%}
-.media-polaroid figcaption{min-height:72px;display:flex;align-items:center;justify-content:center;gap:9px;color:#38234b;font:italic 1.45rem "Space Grotesk"}
-.media-polaroid figcaption span{color:#8f59bd;font-size:1.5rem}
-.polaroid-tape{position:absolute;z-index:4;top:-13px;left:37%;width:82px;height:27px;background:#b78ce7c9;transform:rotate(-5deg);box-shadow:0 2px 8px #160c24aa}
-.collage-star,.collage-heart{position:absolute;color:#d0aaff;text-shadow:0 0 18px #a66be2}
-.star-one{left:7%;bottom:14%;font-size:2.2rem}.star-two{right:7%;bottom:18%;font-size:2.6rem}.collage-heart{top:25%;left:48%;font-size:2.4rem;transform:rotate(-15deg)}
-@media(max-width:650px){.media-collage{min-height:500px;padding:65px 5% 38px;border-radius:17px;gap:0}.media-collage-title{top:18px;right:8%;font-size:1.5rem}.media-phone{width:49%;padding:9px 7px 11px;border-radius:28px}.media-phone img{height:300px;border-radius:20px}.phone-speaker{top:11px;width:58px;height:10px}.media-polaroid{width:48%;margin:70px 0 0 -22px;padding:9px 9px 0}.media-polaroid img{height:245px}.media-polaroid figcaption{min-height:55px;font-size:1rem}.polaroid-tape{width:60px;height:20px;top:-10px}.star-one{font-size:1.5rem}.star-two{font-size:1.8rem}}
+/* Fotos de apresentação do mídia kit */
+.media-photos{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:34px;align-items:start}.media-photo{margin:0;position:relative;background:linear-gradient(145deg,#2c1b3c,#171020);border:1px solid #ffffff22;border-radius:16px;padding:12px;box-shadow:0 18px 45px #05030a66;overflow:hidden}.media-photo img{display:block;width:100%;height:430px;object-fit:cover;border-radius:10px}.media-photo-beauty img{object-position:center 35%}.media-photo-bride img{object-position:center 35%}.media-photo figcaption{padding:14px 6px 5px;color:#cba9f3;font-size:.65rem;letter-spacing:.16em;font-weight:700}.media-photo-beauty{transform:rotate(-1deg)}.media-photo-bride{transform:rotate(1deg);margin-top:38px}@media(max-width:650px){.media-photos{grid-template-columns:1fr;gap:16px}.media-photo img{height:390px}.media-photo-bride{margin-top:0}}
 
-/* Reels incorporados: player oficial dentro da página */
-.reel-grid{grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;gap:18px}
-.reel-card{min-width:0;min-height:0;aspect-ratio:auto;background:#1b1325;border:1px solid #ffffff17;border-radius:13px;padding:10px;display:flex;flex-direction:column;gap:8px;overflow:hidden}
-.reel-card:before{display:none}
-.reel-card .instagram-media{width:100%!important;min-width:0!important;max-width:540px!important;margin:0 auto!important;background:#fff;border:0;border-radius:10px;}
-.reel-card iframe{max-width:100%!important}
-.reel-category{display:block;padding:4px 3px 0}
-@media(max-width:900px){.reel-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:650px){.reel-grid{grid-template-columns:1fr;gap:16px}.reel-card{padding:8px}.reel-card .instagram-media{max-width:540px!important}}
+.tiktok-card{display:block;margin-top:24px;padding:28px 30px;border:1px solid #ffffff24;border-radius:16px;background:linear-gradient(115deg,#241630,#1a1224 65%,#302044);transition:.2s}.tiktok-card:hover{border-color:#bd8cff;transform:translateY(-3px)}.tiktok-top{display:flex;justify-content:space-between;align-items:center}.tiktok-label{font-size:.65rem;letter-spacing:.16em;color:#c69cff;font-weight:700}.tiktok-arrow{font-size:1.25rem;color:#d8bdff}.tiktok-numbers{display:flex;gap:58px;margin:24px 0 18px}.tiktok-numbers strong{display:block;font:600 clamp(2rem,4vw,3rem) "Space Grotesk";color:#e1caff}.tiktok-numbers span{display:block;color:#a99bb7;font-size:.75rem;margin-top:4px}.tiktok-card p{max-width:650px;color:#c9bfd5;font-size:.85rem;line-height:1.7;margin:0 0 18px}.tiktok-cta{font-size:.75rem;font-weight:700;color:#d8bdff}@media(max-width:650px){.tiktok-card{padding:22px}.tiktok-numbers{gap:35px}}
